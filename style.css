@@ -1,0 +1,33 @@
+.bg-image
+{
+    background-image:url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/foodbg.png");
+    height:100vh;
+    background-size:cover;
+}
+.meals-card
+{
+    background-color:#f6c56e ;
+    border-top-right-radius:20px;
+    border-top-left-radius:20px;
+    padding: 15px;
+    color: #323f4b;
+
+}
+
+.main-heading
+{
+    font-family: "Bree Serif";
+}
+.para
+{
+    font-family: "Roboto";
+}
+.button
+{
+    font-family: "Roboto";
+    background-color: #ffffff;
+    border-radius:20px;
+    border-width: 0px;
+    height:36px;
+    width: 120px;
+}
